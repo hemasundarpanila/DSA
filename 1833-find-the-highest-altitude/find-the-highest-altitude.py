@@ -4,7 +4,9 @@ class Solution:
         maxi=0
         for i in range(len(gain)):
             al=al+gain[i]
-            maxi=max(maxi,al)
+            # maxi=max(maxi,al)
+            if al>maxi:
+                maxi=al
         return maxi    
 
         
